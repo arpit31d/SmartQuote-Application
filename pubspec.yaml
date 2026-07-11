@@ -1,0 +1,41 @@
+name: miniproject
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.1
+  intl: ^0.19.0
+  http: ^1.2.0
+  url_launcher: ^6.2.5
+  pdf: ^3.10.7      
+  printing: ^5.11.1  
+  share_plus: ^10.0.0 
+  mysql1: ^0.20.0
+  mailer: ^6.6.0
+  shared_preferences: ^2.5.3
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/images/vit logo.webp
+    - assets/images/app logo.png
+
+
